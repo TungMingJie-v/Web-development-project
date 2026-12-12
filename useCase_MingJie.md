@@ -1,4 +1,4 @@
-Use case: Link & Message Safety Check Management (done)
+Use case: Link & Message Safety Check Management 
 	Primary Actor: PWID (User)
 	Secondary Actor: Trusted Supporter (receives optional escalation)
 	CRUD Mapping:
